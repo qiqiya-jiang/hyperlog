@@ -3,19 +3,34 @@
         {
             "name": "Win32",
             "includePath": [
-                "${workspaceFolder}/**",
-                "${workspaceFolder}/logger"
+                "${workspaceFolder}/**",  // 包含项目所有目录
+                "${workspaceFolder}/logger",
+                "${workspaceFolder}/third_party/**",
+                "${workspaceFolder}/third_party/cryptopp_cmake",
+                "${workspaceFolder}/third_party/protobuf/src",
+                "${workspaceFolder}/third_party/fmt/include",
+                "${workspaceFolder}/third_party/vcpkg/installed/x64-windows/include",  // vcpkg 头文件
+                "${workspaceFolder}/third_party/vcpkg/installed/x64-windows/include/openssl",  // OpenSSL 特定
+                "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.38.33130/include",  // MSVC 标准库
+                "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um",
+                "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+                "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt"
             ],
             "defines": [
-                "_DEBUG",
-                "UNICODE",
-                "_UNICODE"
+                "_WIN32",
+                "_WIN64",
+                "WIN32",
+                "WIN64",
+                "NOMINMAX",  // 防止 Windows.h 定义 min/max 宏
+                "_CRT_SECURE_NO_WARNINGS",
+                "_SCL_SECURE_NO_WARNINGS"
             ],
             "windowsSdkVersion": "10.0.26100.0",
-            "compilerPath": "cl.exe",
+            "compilerPath": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.38.33130/bin/Hostx64/x64/cl.exe",
             "cStandard": "c17",
             "cppStandard": "c++17",
-            "intelliSenseMode": "windows-msvc-x64"
+            "intelliSenseMode": "windows-msvc-x64",
+            "configurationProvider": "ms-vscode.cmake-tools"  // 如果你有 CMake Tools 扩展
         }
     ],
     "version": 4
