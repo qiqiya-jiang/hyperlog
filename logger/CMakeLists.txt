@@ -4,22 +4,26 @@ include_guard(GLOBAL)
 project(hyperlog)
 
 # 设置vcpkg工具链
-set(VCPKG_ROOT "F:/1/hyperlog/third_party/vcpkg")
-set(CMAKE_TOOLCHAIN_FILE "${VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmke" CACHE STRING "Vcpkg toolchain file")
+set(VCPKG_ROOT "F:/1/vcpkg/scripts/buildsystems/vcpkg.cmake")
+set(CMAKE_TOOLCHAIN_FILE "${VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake" CACHE STRING "Vcpkg toolchain file")
 
 # 包含目录
 include_directories(
     .
-    third_party/cryptopp_cmake
     third_party/protobuf
     third_party/fmt/include
+
+    # 添加googletest头文件目录
+    third_party/googletest/googletest/include
+    third_party/googletest/googlemock/include
 )
 
 # 添加子目录构建静态链接的第三方库
-add_subdirectory(third_party/cryptopp_cmake)
 add_subdirectory(third_party/protobuf)
+add_subdirectory(third_party/googletest)
 
 # 查找vcpkg管理的库
+find_package(cryptopp REQUIRED)
 find_package(OpenSSL REQUIRED)
 find_package(ZLIB REQUIRED)
 find_package(zstd REQUIRED)
@@ -58,7 +62,7 @@ target_link_libraries(logger PRIVATE
 
     # 使用vcpkg找到库
     OpenSSL::SSL
-    OpenSSl::Crypto
+    OpenSSL::Crypto
     ZLIB::ZLIB
     zstd::libzstd_static
 )
