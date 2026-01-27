@@ -1,7 +1,7 @@
 #pragma once
 
 #include "compress/compress.h"
-#include "third_party/x64-windows/include/zlib.h"
+#include "zlib.h"
 
 namespace logger {
     namespace compress {

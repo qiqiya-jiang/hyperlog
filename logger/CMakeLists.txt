@@ -13,6 +13,9 @@ include_directories(
     third_party/protobuf
     third_party/fmt/include
 
+    # 添加zlib和zstd头文件目录 - 新增这行
+    third_party/x64-windows/include
+
     # 添加googletest头文件目录
     third_party/googletest/googletest/include
     third_party/googletest/googlemock/include

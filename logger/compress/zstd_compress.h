@@ -1,7 +1,7 @@
 #pragma once
 
 #include "compress/compress.h"
-#include "third_party/x64-windows/include/zstd.h"
+#include <memory>
 
 namespace logger {
     namespace compress {
@@ -10,6 +10,14 @@ namespace logger {
                 ZstdCompress();
 
                 ~ZstdCompress() override;
+
+                // 禁用拷贝
+                ZstdCompress(const ZstdCompress&) = delete;
+                ZstdCompress& operator=(const ZstdCompress&) = delete;
+
+                // 允许移动
+                ZstdCompress(ZstdCompress&&) noexcept;
+                ZstdCompress& operator=(ZstdCompress&&) noexcept;
 
                 size_t Compress(const void* input, size_t input_size, void* output, size_t output_size) override;
 
@@ -20,11 +28,8 @@ namespace logger {
                 size_t CompressedBound(size_t input_size) override;
 
             private:
-                void ResetUncompressStream_();
-
-            private:
-                ZSTD_CCtx* cctx_;
-                ZSTD_DCtx* dctx_;
+                class Impl;
+                std::unique_ptr<Impl> pImpl;
         };
     } // namespace compress
 } // namespace logger

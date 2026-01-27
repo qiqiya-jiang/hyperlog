@@ -3,35 +3,18 @@
         {
             "name": "Win32",
             "includePath": [
-                "${workspaceFolder}/**",
-                "${workspaceFolder}/logger",
-                "${workspaceFolder}/third_party/**",
-                "${workspaceFolder}/third_party/cryptopp_cmake",
-                "${workspaceFolder}/third_party/protobuf/src",
-                "${workspaceFolder}/third_party/fmt/include",
-                "${workspaceFolder}/third_party/vcpkg/installed/x64-windows/include",
-                "${workspaceFolder}/third_party/vcpkg/installed/x64-windows/include/openssl",
-                "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.38.33130/include",
-                "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um",
-                "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
-                "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
-                "${workspaceFolder}"
+                "${workspaceFolder}/**"
             ],
             "defines": [
-                "_WIN32",
-                "_WIN64",
-                "WIN32",
-                "WIN64",
-                "NOMINMAX",
-                "_CRT_SECURE_NO_WARNINGS",
-                "_SCL_SECURE_NO_WARNINGS"
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
             ],
             "windowsSdkVersion": "10.0.26100.0",
-            "compilerPath": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.38.33130/bin/Hostx64/x64/cl.exe",
+            "compilerPath": "cl.exe",
             "cStandard": "c17",
             "cppStandard": "c++17",
-            "intelliSenseMode": "windows-msvc-x64",
-            "configurationProvider": "ms-vscode.cmake-tools"
+            "intelliSenseMode": "windows-msvc-x64"
         }
     ],
     "version": 4
