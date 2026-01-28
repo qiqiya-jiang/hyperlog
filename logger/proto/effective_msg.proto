@@ -1,0 +1,13 @@
+syntax = "proto3";
+option optimize_for = LITE_RUNTIME;
+
+message EffectiveMsg {
+    int32 level = 1;          // 日志级别（32位整数）
+    int64 timestamp = 2;      // 时间戳（64位整数，毫秒）
+    int32 pid = 3;            // 进程ID
+    int32 tid = 4;            // 线程ID  
+    int32 line = 5;           // 代码行号
+    string file_name = 6;     // 文件名
+    string func_name = 7;     // 函数名
+    string log_info = 8;      // 日志内容
+}
