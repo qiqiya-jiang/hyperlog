@@ -53,6 +53,10 @@ namespace logger {
         POST_REPEATED_TASK(task_runner_, [this]() { ElimateFiles_(); }, conf_.interval, -1);
     }
 
+    EffectiveSink::~EffectiveSink() {
+        CloseCurrentFile_();
+    }
+
     void EffectiveSink::Log(const LogMsg& msg) {
         static thread_local MemoryBuf buf;
         formatter_->Format(msg, &buf);
@@ -138,10 +142,22 @@ namespace logger {
             detail::ChunkHeader chunk_header;
             chunk_header.size = slave_cache_->Size();
             memcpy(chunk_header.pub_key, client_pub_key_.data(), client_pub_key_.size());
-            std::ofstream ofs(file_path, std::ios::binary | std::ios::app);
-            ofs.write(reinterpret_cast<char*>(&chunk_header), sizeof(chunk_header));
-            ofs.write(reinterpret_cast<char*>(slave_cache_->Data()), chunk_header.size);
-            ofs.close();
+            if (current_ofs_ && current_ofs_->is_open()) {
+                // 直接写入已打开的文件流
+                current_ofs_->write(reinterpret_cast<char*>(&chunk_header), sizeof(chunk_header));
+                current_ofs_->write(reinterpret_cast<char*>(slave_cache_->Data()), chunk_header.size);
+                current_ofs_->flush();
+                
+                // 更新文件大小跟踪
+                current_file_size_ += sizeof(chunk_header) + chunk_header.size;
+            } else {
+                // 回退到原来的方式（保持兼容性）
+                std::ofstream ofs(file_path, std::ios::binary | std::ios::app);
+                ofs.write(reinterpret_cast<char*>(&chunk_header), sizeof(chunk_header));
+                ofs.write(reinterpret_cast<char*>(slave_cache_->Data()), chunk_header.size);
+                ofs.close();
+                current_file_size_ = fs::GetFileSize(file_path);
+            }
         }
 
         slave_cache_->Clear();
@@ -158,28 +174,49 @@ namespace logger {
             return (conf_.dir / (conf_.prefix + "_" + time_buf));
         };
 
-        if (log_file_path_.empty()) {
-            log_file_path_ = GetDateTimePath().string() + ".log";
+        bool need_new_file = false;
+        
+        if (!current_ofs_ || !current_ofs_->is_open()) {
+            need_new_file = true;
         } else {
-            auto file_size = fs::GetFileSize(log_file_path_);
+            // 检查文件大小是否超过限制
             bytes single_bytes = space_cast<bytes>(conf_.single_size);
-            if (file_size > single_bytes.count()) {
-                auto date_time_path = GetDateTimePath();
-                auto file_path = date_time_path.string() + ".log";
-                if (std::filesystem::exists(file_path)) {
-                    int index = 0;
-                    for (auto& p : std::filesystem::directory_iterator(conf_.dir)) {
-                        if (p.path().filename().string().find(date_time_path.string()) != std::string::npos) {
-                            ++index;
-                        }
-                    }
-                    log_file_path_ = date_time_path.string() + "_" + std::to_string(index) + ".log";
-                } else {
-                    log_file_path_ = file_path;
-                }
+            if (current_file_size_ > single_bytes.count()) {
+                need_new_file = true;
             }
         }
-        LOG_INFO("EffectiveSink::GetFilePath_: log_file_path={}", log_file_path_.string());
+        
+        if (need_new_file) {
+            // 关闭当前文件
+            if (current_ofs_) {
+                current_ofs_->close();
+            }
+            
+            // 生成新文件名（保持你原来的逻辑）
+            auto date_time_path = GetDateTimePath();
+            auto file_path = date_time_path.string() + ".log";
+            if (std::filesystem::exists(file_path)) {
+                int index = 0;
+                for (auto& p : std::filesystem::directory_iterator(conf_.dir)) {
+                    if (p.path().filename().string().find(date_time_path.string()) != std::string::npos) {
+                        ++index;
+                    }
+                }
+                log_file_path_ = date_time_path.string() + "_" + std::to_string(index) + ".log";
+            } else {
+                log_file_path_ = file_path;
+            }
+            
+            // 打开新文件并保持打开状态
+            current_ofs_ = std::make_unique<std::ofstream>(
+                log_file_path_, 
+                std::ios::binary | std::ios::app
+            );
+            
+            // 更新文件大小跟踪
+            current_file_size_ = fs::GetFileSize(log_file_path_);
+        }
+        
         return log_file_path_;
     }
 
@@ -204,6 +241,12 @@ namespace logger {
                 LOG_INFO("EffectiveSink::ElimateFiles_: remove file={}", file.string());
                 std::filesystem::remove(file);
             }
+        }
+    }
+
+    void EffectiveSink::CloseCurrentFile_() {
+        if (current_ofs_ && current_ofs_->is_open()) {
+            current_ofs_->close();
         }
     }
 } // namespace logger
