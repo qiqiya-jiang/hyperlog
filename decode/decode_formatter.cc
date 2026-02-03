@@ -1,4 +1,5 @@
 #include "decode_formatter.h"
+#include "log_common.h"
 
 #include <chrono>
 #include <ctime>
@@ -43,18 +44,19 @@ void DecodeFormatter::SetPattern(const std::string& pattern) {
 std::vector<std::unique_ptr<FlagFormatter>> flag_formatters_;
 
 static const char* GetLevelStr(int32_t level) {
-    switch (level) {
-        case 0:
+    using Level = logger::LogLevel;
+    switch (static_cast<Level>(level)) {
+        case Level::kTrace:
             return "V";
-        case 1:
+        case Level::kDebug:
             return "D";
-        case 2:
+        case Level::kInfo:
             return "I";
-        case 3:
+        case Level::kWarn:
             return "W";
-        case 4:
+        case Level::kError:
             return "E";
-        case 5:
+        case Level::kFatal:
             return "F";
         default:
             return "U";
