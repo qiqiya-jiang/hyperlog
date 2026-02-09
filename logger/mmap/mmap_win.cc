@@ -11,7 +11,7 @@ namespace logger {
                 }
             }
     };
-    using FileHandPtr = std::unique_ptr<std::remove_pointer_t<HANDLE, FileHandleDeleter>;
+    using FileHandPtr = std::unique_ptr<std::remove_pointer_t<HANDLE>, FileHandleDeleter>;
 
     bool MMapAux::TryMap_(size_t capacity) {
         FileHandPtr file_handle(CreateFileW(file_path_.wstring().c_str(), GENERIC_READ | GENERIC_WRITE, 0, NULL,

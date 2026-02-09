@@ -1,0 +1,20 @@
+^F:\1\HYPERLOG\LOGGER\BUILD\CMAKEFILES\F9310F5E1A8095324F6FE3A5CB6C1A68\EFFECTIVE_MSG.PB.CC.RULE
+setlocal
+F:\1\hyperlog\logger\..\third_party\protobuf\install\bin\protoc.exe --cpp_out=F:/1/hyperlog/logger/build --proto_path=F:/1/hyperlog/logger/proto F:/1/hyperlog/logger/proto/effective_msg.proto
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\1\HYPERLOG\LOGGER\CMAKELISTS.TXT
+setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog/logger -BF:/1/hyperlog/logger/build --check-stamp-file F:/1/hyperlog/logger/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

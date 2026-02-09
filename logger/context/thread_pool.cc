@@ -58,4 +58,4 @@ namespace logger {
             return true;
         }
     } // namespace ctx
-} // namespace logger;
+} // namespace logger

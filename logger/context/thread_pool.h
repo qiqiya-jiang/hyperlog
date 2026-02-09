@@ -91,6 +91,6 @@ namespace logger {
                 std::atomic<uint32_t> thread_count_;
                 std::atomic<bool> is_shutdown_;
                 std::atomic<bool> is_available_;
-        }
+        };
     } // namespace ctx
 } // namespace logger

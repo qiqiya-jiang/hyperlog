@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{03FE1500-3ED7-3B82-A82D-B8A873DFF034}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\1\hyperlog\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule F:/1/hyperlog/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeCCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeCXXCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeRCCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeSystem.cmake;F:\1\vcpkg\scripts\buildsystems\vcpkg.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeCCompilerABI.c;F:\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCXXCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeCXXCompilerABI.cpp;F:\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCompilerIdDetection.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDependentOption.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCXXCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerABI.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerId.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerSupport.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineRCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineSystem.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeFindBinUtils.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseImplicitIncludeInfo.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseImplicitLinkInfo.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseLibraryArchitecture.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeRCCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeSystem.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCXXCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCompilerCommon.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestRCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ADSP-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ARMCC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ARMClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\AppleClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Borland-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Clang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Cray-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\CrayClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GHS-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GNU-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\HP-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IAR-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Intel-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\LCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\NVHPC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\OrangeC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\PGI-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\PathScale-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SCO-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TI-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TIClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Tasking-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Watcom-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XL-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\zOS-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CompilerId\VS-10.vcxproj.in;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeDetermineLinkerId.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\FeatureTesting.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-Determine-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule F:/1/hyperlog/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeCCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeCXXCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeRCCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeSystem.cmake;F:\1\vcpkg\scripts\buildsystems\vcpkg.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeCCompilerABI.c;F:\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCXXCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeCXXCompilerABI.cpp;F:\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCompilerIdDetection.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDependentOption.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCXXCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerABI.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerId.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerSupport.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineRCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineSystem.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeFindBinUtils.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseImplicitIncludeInfo.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseImplicitLinkInfo.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseLibraryArchitecture.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeRCCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeSystem.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCXXCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCompilerCommon.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestRCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ADSP-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ARMCC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ARMClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\AppleClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Borland-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Clang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Cray-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\CrayClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GHS-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GNU-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\HP-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IAR-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Intel-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\LCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\NVHPC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\OrangeC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\PGI-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\PathScale-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SCO-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TI-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TIClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Tasking-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Watcom-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XL-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\zOS-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CompilerId\VS-10.vcxproj.in;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeDetermineLinkerId.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\FeatureTesting.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-Determine-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule F:/1/hyperlog/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeCCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeCXXCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeRCCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeSystem.cmake;F:\1\vcpkg\scripts\buildsystems\vcpkg.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeCCompilerABI.c;F:\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCXXCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeCXXCompilerABI.cpp;F:\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCompilerIdDetection.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDependentOption.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCXXCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerABI.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerId.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerSupport.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineRCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineSystem.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeFindBinUtils.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseImplicitIncludeInfo.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseImplicitLinkInfo.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseLibraryArchitecture.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeRCCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeSystem.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCXXCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCompilerCommon.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestRCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ADSP-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ARMCC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ARMClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\AppleClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Borland-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Clang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Cray-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\CrayClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GHS-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GNU-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\HP-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IAR-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Intel-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\LCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\NVHPC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\OrangeC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\PGI-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\PathScale-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SCO-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TI-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TIClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Tasking-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Watcom-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XL-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\zOS-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CompilerId\VS-10.vcxproj.in;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeDetermineLinkerId.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\FeatureTesting.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-Determine-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule F:/1/hyperlog/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeCCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeCXXCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeRCCompiler.cmake;F:\1\hyperlog\build\CMakeFiles\3.31.0\CMakeSystem.cmake;F:\1\vcpkg\scripts\buildsystems\vcpkg.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeCCompilerABI.c;F:\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCXXCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeCXXCompilerABI.cpp;F:\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeCompilerIdDetection.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDependentOption.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCXXCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerABI.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerId.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineCompilerSupport.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineRCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeDetermineSystem.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeFindBinUtils.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseImplicitIncludeInfo.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseImplicitLinkInfo.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeParseLibraryArchitecture.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeRCCompiler.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeSystem.cmake.in;F:\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCXXCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestCompilerCommon.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeTestRCCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ADSP-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ARMCC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\ARMClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\AppleClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Borland-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Clang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Cray-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\CrayClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GHS-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GNU-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\HP-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IAR-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Intel-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\LCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\NVHPC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\OrangeC-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\PGI-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\PathScale-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SCO-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TI-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TIClang-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Tasking-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\Watcom-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XL-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\zOS-C-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-3.31\Modules\CompilerId\VS-10.vcxproj.in;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CMakeDetermineLinkerId.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\FeatureTesting.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-Determine-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;F:\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="F:\1\hyperlog\build\ZERO_CHECK.vcxproj">
+      <Project>{B1153C71-A472-3CF0-8C76-C988864446EB}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\decode\decoder.vcxproj">
+      <Project>{A89450B3-ECEA-3BAD-98B2-1A86213DFD9E}</Project>
+      <Name>decoder</Name>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\logger\generate_proto.vcxproj">
+      <Project>{15208327-44C5-39BC-894E-7D350D21D8FB}</Project>
+      <Name>generate_proto</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\logger\googletest-build\googlemock\gmock.vcxproj">
+      <Project>{DAC8BB0B-BFBE-3C18-A40B-105D766BC6DA}</Project>
+      <Name>gmock</Name>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\logger\googletest-build\googlemock\gmock_main.vcxproj">
+      <Project>{14D3BE90-EBEF-3273-9E52-8A0A24C5C95C}</Project>
+      <Name>gmock_main</Name>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\logger\googletest-build\googletest\gtest.vcxproj">
+      <Project>{D9ED9B60-2062-3272-B1CD-BB68EEF653EF}</Project>
+      <Name>gtest</Name>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\logger\googletest-build\googletest\gtest_main.vcxproj">
+      <Project>{BE49EB31-AA16-38A4-9D0D-75EF2EB11D26}</Project>
+      <Name>gtest_main</Name>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\logger\logger.vcxproj">
+      <Project>{BA1537CA-4319-35FE-AADB-CD2775D2F065}</Project>
+      <Name>logger</Name>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\example\logger_example.vcxproj">
+      <Project>{73BB821C-8153-3CDD-9433-96B6093F8CAA}</Project>
+      <Name>logger_example</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

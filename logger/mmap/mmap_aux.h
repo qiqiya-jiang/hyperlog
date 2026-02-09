@@ -50,7 +50,9 @@ namespace logger {
 
             void Sync_();
 
-            void IsValid_() const;
+            bool IsValid_() const;
+
+            MmapHeader* Header_() const;
 
             void Init_();
 

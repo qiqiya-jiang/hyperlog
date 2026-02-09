@@ -17,7 +17,7 @@ namespace logger {
 
     private:
         std::string_view info_;
-        std::chrono::time_point<std::chrono::steady_clock> start_
+        std::chrono::time_point<std::chrono::steady_clock> start_;
     };
 }  // namespace logger
 

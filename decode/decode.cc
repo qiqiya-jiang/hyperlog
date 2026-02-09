@@ -7,9 +7,9 @@
 #include <vector>
 
 #include "decode_formatter.h"
-#include "logger/compress/zstd_compress.h"
-#include "logger/crypt/aes_crypt.h"
-#include "logger/sinks/effective_sink.h"
+#include "compress/zstd_compress.h"
+#include "crypt/aes_crypt.h"
+#include "sinks/effective_sink.h"
 
 using namespace logger;
 using namespace logger::detail;
@@ -109,9 +109,9 @@ int main(int argc, char* argv[]) {
     std::string pri_key = argv[2];
     std::string output_file_path = argv[3];
     #else
-    std::string input_file_path = "D:/logger/loggerdemo_20241023210917.log";
+    std::string input_file_path = "F:/1/logger_example/loggerdemo_20241023210917.log";
     std::string pri_key = "FAA5BBE9017C96BF641D19D0144661885E831B5DDF52539EF1AB4790C05E665E";
-    std::string output_file_path = "D:/logger/d.txt";
+    std::string output_file_path = "F:/1/logger_example/d.txt";
     #endif
     try {
         decode_formatter = std::make_unique<DecodeFormatter>();

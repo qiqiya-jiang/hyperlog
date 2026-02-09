@@ -1,65 +1,53 @@
+cmake_minimum_required(VERSION 3.15)
+
 include_guard(GLOBAL)
+
+# 设置vcpkg工具链
+set(VCPKG_TARGET_TRIPLET "x64-windows-static" CACHE STRING "")
+set(CMAKE_TOOLCHAIN_FILE "F:/1/vcpkg/scripts/buildsystems/vcpkg.cmake"
+    CACHE STRING "Vcpkg toolchain file")
 
 # 设置项目名
 project(hyperlog)
 
-# 设置vcpkg工具链
-set(VCPKG_ROOT "F:/1/vcpkg/scripts/buildsystems/vcpkg.cmake")
-set(CMAKE_TOOLCHAIN_FILE "${VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake" CACHE STRING "Vcpkg toolchain file")
+# 设置C++标准
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-set(PROTOBUF_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/third_party/protobuf/install)
-set(PROTOBUF_INCLUDE_DIR ${PROTOBUF_ROOT}/include)
-set(PROTOBUF_LIBRARY ${PROTOBUF_ROOT}/lib/libprotobuf.lib)
-set(PROTOBUF_PROTOC_EXECUTABLE ${PROTOBUF_ROOT}/bin/protoc.exe)
+if(MSVC)
+    add_compile_options(/utf-8)
+endif()
+
+find_package(Protobuf CONFIG REQUIRED)
 
 # 生成 protobuf 代码
 set(PROTO_FILE "effective_msg.proto")
-set(PROTO_PATH "${CMAKE_CURRENT_SOURCE_DIR}/logger/proto")
+set(PROTO_PATH "${CMAKE_CURRENT_SOURCE_DIR}/proto")
+set(PROTO_SRCS "${CMAKE_CURRENT_BINARY_DIR}/effective_msg.pb.cc")
+set(PROTO_HDRS "${CMAKE_CURRENT_BINARY_DIR}/effective_msg.pb.h")
 
-# 确保 protoc 存在
-if (EXISTS ${PROTOBUF_PROTOC_EXECUTABLE})
-    # 生成 .pb.cc 和 .pb.h 文件
-    set(PROTO_SRCS "${CMAKE_CURRENT_BINARY_DIR}/effective_msg.pb.cc")
-    set(PROTO_HDRS "${CMAKE_CURRENT_BINARY_DIR}/effective_msg.pb.h")
-    
-    add_custom_command(
-        OUTPUT ${PROTO_SRCS} ${PROTO_HDRS}
-        COMMAND ${PROTOBUF_PROTOC_EXECUTABLE}
-        ARGS --cpp_out=${CMAKE_CURRENT_BINARY_DIR}
-             --proto_path=${PROTO_PATH}
-             ${PROTO_PATH}/${PROTO_FILE}
-        DEPENDS ${PROTO_PATH}/${PROTO_FILE}
-        COMMENT "Generating protobuf code"
-        VERBATIM
-    )
-else()
-    message(WARNING "protoc not found at ${PROTOBUF_PROTOC_EXECUTABLE}")
-endif()
-
-# 包含目录
-include_directories(
-    .
-    third_party/protobuf
-    third_party/fmt/include
-
-    # 添加zlib和zstd头文件目录
-    third_party/x64-windows/include
-
-    third_party/protobuf/install/include
-
-    # 添加googletest头文件目录
-    third_party/googletest/googletest/include
-    third_party/googletest/googlemock/include
+add_custom_command(
+    OUTPUT ${PROTO_SRCS} ${PROTO_HDRS}
+    COMMAND ${Protobuf_PROTOC_EXECUTABLE} --cpp_out=${CMAKE_CURRENT_BINARY_DIR}
+            -I ${PROTO_PATH}
+            ${PROTO_PATH}/${PROTO_FILE}
+    DEPENDS ${PROTO_PATH}/${PROTO_FILE}
+    COMMENT "Generating protobuf code"
 )
 
+set_source_files_properties(${PROTO_SRCS} ${PROTO_HDRS} PROPERTIES GENERATED TRUE)
+
+add_custom_target(generate_proto ALL DEPENDS ${PROTO_SRCS} ${PROTO_HDRS})
+
 # 添加子目录构建静态链接的第三方库
-add_subdirectory(third_party/googletest)
+add_subdirectory(../third_party/googletest ${CMAKE_CURRENT_BINARY_DIR}/googletest-build)
 
 # 查找vcpkg管理的库
-find_package(cryptopp REQUIRED)
+find_package(cryptopp CONFIG REQUIRED)
 find_package(OpenSSL REQUIRED)
 find_package(ZLIB REQUIRED)
-find_package(zstd REQUIRED)
+find_package(absl CONFIG REQUIRED)
+find_package(Zstd CONFIG REQUIRED)
 
 # 平台相关文件选择
 if (CMAKE_SYSTEM_NAME STREQUAL "Linux")
@@ -93,21 +81,39 @@ set(SRCS
     ${CONTEXT_SRCS}
 )
 
-message(STATUS "libs ${LIBS}")
-
 # 创建库
-add_library(logger STATIC ${SRCS})
+add_library(logger STATIC ${SRCS} ${PROTO_HDRS})
+add_dependencies(logger generate_proto)
 
 # 生成的 .pb.h 文件在 build 目录
-target_include_directories(logger PRIVATE
+target_include_directories(logger PUBLIC
     ${CMAKE_CURRENT_BINARY_DIR}
+    ${PROTOBUF_INCLUDE_DIR}
+    ${CMAKE_CURRENT_SOURCE_DIR}/../third_party/fmt/include
+    ${CMAKE_CURRENT_SOURCE_DIR}        # logger 根目录
+    ${CMAKE_CURRENT_SOURCE_DIR}/mmap
+    ${CMAKE_CURRENT_SOURCE_DIR}/utils
+    ${CMAKE_CURRENT_SOURCE_DIR}/formatter
+    ${CMAKE_CURRENT_SOURCE_DIR}/sinks
+    ${CMAKE_CURRENT_SOURCE_DIR}/compress
+    ${CMAKE_CURRENT_SOURCE_DIR}/crypt
+    ${CMAKE_CURRENT_SOURCE_DIR}/context
 )
 
 # 链接库
-target_link_libraries(logger PRIVATE
-    ${LIBS}
-    cryptopp
-    ${PROTOBUF_LIBRARY}
+target_link_libraries(logger PUBLIC
+    cryptopp::cryptopp
+
+    protobuf::libprotobuf
+    protobuf::libprotoc
+    protobuf::libprotobuf-lite
+
+    absl::base
+    absl::strings
+    absl::log
+    absl::status
+    absl::str_format
+    absl::time
 
     # 使用vcpkg找到库
     OpenSSL::SSL

@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{15208327-44C5-39BC-894E-7D350D21D8FB}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>generate_proto</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\1\hyperlog\build\CMakeFiles\53fe867c21ced8d446ceeb250fb95108\effective_msg.pb.cc.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating protobuf code</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+F:\1\vcpkg\installed\x64-windows\tools\protobuf\protoc.exe --cpp_out=F:/1/hyperlog/build/logger -I F:/1/hyperlog/logger/proto F:/1/hyperlog/logger/proto/effective_msg.proto
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\logger\proto\effective_msg.proto;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\build\logger\effective_msg.pb.cc;F:\1\hyperlog\build\logger\effective_msg.pb.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating protobuf code</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+F:\1\vcpkg\installed\x64-windows\tools\protobuf\protoc.exe --cpp_out=F:/1/hyperlog/build/logger -I F:/1/hyperlog/logger/proto F:/1/hyperlog/logger/proto/effective_msg.proto
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\logger\proto\effective_msg.proto;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\build\logger\effective_msg.pb.cc;F:\1\hyperlog\build\logger\effective_msg.pb.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating protobuf code</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+F:\1\vcpkg\installed\x64-windows\tools\protobuf\protoc.exe --cpp_out=F:/1/hyperlog/build/logger -I F:/1/hyperlog/logger/proto F:/1/hyperlog/logger/proto/effective_msg.proto
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\logger\proto\effective_msg.proto;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\build\logger\effective_msg.pb.cc;F:\1\hyperlog\build\logger\effective_msg.pb.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating protobuf code</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+F:\1\vcpkg\installed\x64-windows\tools\protobuf\protoc.exe --cpp_out=F:/1/hyperlog/build/logger -I F:/1/hyperlog/logger/proto F:/1/hyperlog/logger/proto/effective_msg.proto
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\logger\proto\effective_msg.proto;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\build\logger\effective_msg.pb.cc;F:\1\hyperlog\build\logger\effective_msg.pb.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\1\hyperlog\build\CMakeFiles\4139e476b98de364ce952e390d0cbe65\generate_proto.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\build\logger\effective_msg.pb.cc;F:\1\hyperlog\build\logger\effective_msg.pb.h;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\build\logger\CMakeFiles\generate_proto</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\build\logger\effective_msg.pb.cc;F:\1\hyperlog\build\logger\effective_msg.pb.h;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\build\logger\CMakeFiles\generate_proto</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\build\logger\effective_msg.pb.cc;F:\1\hyperlog\build\logger\effective_msg.pb.h;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\build\logger\CMakeFiles\generate_proto</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\build\logger\effective_msg.pb.cc;F:\1\hyperlog\build\logger\effective_msg.pb.h;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\build\logger\CMakeFiles\generate_proto</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</VerifyInputsAndOutputsExist>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\1\hyperlog\logger\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule F:/1/hyperlog/logger/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/logger/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\vcpkg\installed\x64-windows-static\share\absl\abslConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptoppConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptoppConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\openssl\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-config-version.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-config.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-generate.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-module.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-options.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-vcpkg-protoc.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-config.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zlib\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeFindDependencyMacro.cmake;F:\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake;F:\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake;F:\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake;F:\CMake\share\cmake-3.31\Modules\FindOpenSSL.cmake;F:\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;F:\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;F:\CMake\share\cmake-3.31\Modules\FindThreads.cmake;F:\CMake\share\cmake-3.31\Modules\FindZLIB.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake;F:\CMake\share\cmake-3.31\Modules\SelectLibraryConfigurations.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\build\logger\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule F:/1/hyperlog/logger/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/logger/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\vcpkg\installed\x64-windows-static\share\absl\abslConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptoppConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptoppConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\openssl\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-config-version.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-config.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-generate.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-module.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-options.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-vcpkg-protoc.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-config.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zlib\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeFindDependencyMacro.cmake;F:\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake;F:\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake;F:\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake;F:\CMake\share\cmake-3.31\Modules\FindOpenSSL.cmake;F:\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;F:\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;F:\CMake\share\cmake-3.31\Modules\FindThreads.cmake;F:\CMake\share\cmake-3.31\Modules\FindZLIB.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake;F:\CMake\share\cmake-3.31\Modules\SelectLibraryConfigurations.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\build\logger\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule F:/1/hyperlog/logger/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/logger/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\vcpkg\installed\x64-windows-static\share\absl\abslConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptoppConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptoppConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\openssl\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-config-version.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-config.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-generate.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-module.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-options.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-vcpkg-protoc.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-config.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zlib\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeFindDependencyMacro.cmake;F:\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake;F:\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake;F:\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake;F:\CMake\share\cmake-3.31\Modules\FindOpenSSL.cmake;F:\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;F:\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;F:\CMake\share\cmake-3.31\Modules\FindThreads.cmake;F:\CMake\share\cmake-3.31\Modules\FindZLIB.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake;F:\CMake\share\cmake-3.31\Modules\SelectLibraryConfigurations.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\build\logger\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule F:/1/hyperlog/logger/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/logger/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\vcpkg\installed\x64-windows-static\share\absl\abslConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\absl\abslTargets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptopp-static-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptoppConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\cryptopp\cryptoppConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\openssl\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-config-version.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-config.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-generate.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-module.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-options.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets-vcpkg-protoc.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\protobuf-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\protobuf\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-config.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\utf8_range\utf8_range-targets.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zlib\vcpkg-cmake-wrapper.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdConfig.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdConfigVersion.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets-debug.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets-release.cmake;F:\1\vcpkg\installed\x64-windows-static\share\zstd\zstdTargets.cmake;F:\CMake\share\cmake-3.31\Modules\CMakeFindDependencyMacro.cmake;F:\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake;F:\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake;F:\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake;F:\CMake\share\cmake-3.31\Modules\FindOpenSSL.cmake;F:\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;F:\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;F:\CMake\share\cmake-3.31\Modules\FindThreads.cmake;F:\CMake\share\cmake-3.31\Modules\FindZLIB.cmake;F:\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake;F:\CMake\share\cmake-3.31\Modules\SelectLibraryConfigurations.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\build\logger\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="F:\1\hyperlog\build\logger\CMakeFiles\generate_proto">
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="F:\1\hyperlog\build\ZERO_CHECK.vcxproj">
+      <Project>{B1153C71-A472-3CF0-8C76-C988864446EB}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

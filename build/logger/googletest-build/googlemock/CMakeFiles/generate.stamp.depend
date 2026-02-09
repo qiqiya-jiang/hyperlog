@@ -1,0 +1,10 @@
+# CMake generation dependency list for this directory.
+F:/1/hyperlog/third_party/googletest/googlemock/CMakeLists.txt
+F:/1/hyperlog/third_party/googletest/googlemock/cmake/gmock.pc.in
+F:/1/hyperlog/third_party/googletest/googlemock/cmake/gmock_main.pc.in
+F:/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake
+F:/CMake/share/cmake-3.31/Modules/CheckIncludeFile.cmake
+F:/CMake/share/cmake-3.31/Modules/CheckLibraryExists.cmake
+F:/CMake/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake
+F:/CMake/share/cmake-3.31/Modules/FindPackageMessage.cmake
+F:/CMake/share/cmake-3.31/Modules/FindThreads.cmake

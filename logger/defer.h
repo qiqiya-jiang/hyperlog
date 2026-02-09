@@ -14,7 +14,7 @@ namespace logger {
             ExecuteOnScopeExit& operator=(const ExecuteOnScopeExit&) = delete;
 
             template <typename F, typename... Args>
-            ExecuteOnScopeExit(F&& f, Args&&.. args) {
+            ExecuteOnScopeExit(F&& f, Args&&... args) {
                 func_ = std::bind(std::forward<F>(f), std::forward<Args>(args)...);
             }
 

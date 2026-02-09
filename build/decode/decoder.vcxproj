@@ -1,0 +1,403 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A89450B3-ECEA-3BAD-98B2-1A86213DFD9E}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>decoder</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="do_not_import_user.props" Condition="exists('do_not_import_user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\build\decode\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">decoder.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">decoder</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\build\decode\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">decoder.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">decoder</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\build\decode\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">decoder.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">decoder</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\build\decode\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">decoder.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">decoder</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "F:/1/vcpkg/installed/x64-windows-static/include" /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;CRYPTOPP_INCLUDE_PREFIX=cryptopp;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;CRYPTOPP_INCLUDE_PREFIX=cryptopp;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;F:\1\vcpkg\installed\x64-windows-static\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;F:\1\vcpkg\installed\x64-windows-static\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file F:/1/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary F:/1/hyperlog/build/decode/Debug/decoder.exe -installedDir F:/1/vcpkg/installed/x64-windows-static/debug/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\logger\Debug\logger.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\cryptopp.lib;kernel32.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\libprotocd.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\libprotobufd.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\libupbd.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\utf8_range.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\libprotobuf-lited.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_check_op.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_die_if_null.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_flags_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_flags_marshalling.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_flags_reflection.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_flags_config.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_flags_program_name.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_flags_private_handle_accessor.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_flags_commandlineflag.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_flags_commandlineflag_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_initialize.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_raw_hash_set.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_hashtablez_sampler.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_distributions.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_seed_sequences.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_internal_entropy_pool.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_internal_randen.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_internal_randen_hwaes.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_internal_randen_hwaes_impl.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_internal_randen_slow.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_internal_platform.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_internal_seed_material.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_random_seed_gen_exception.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_statusor.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\utf8_validity.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_conditions.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_message.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_examine_stack.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_format.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_nullguard.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_structured_proto.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_log_sink_set.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_globals.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_globals.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_sink.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_entry.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_proto.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_vlog_config_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_internal_fnmatch.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_status.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_cord.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_cordz_info.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_cord_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_hash.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_city.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_cordz_functions.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_exponential_biased.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_cordz_handle.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_synchronization.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_graphcycles_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_kernel_timeout_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_tracing_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_crc_cord_state.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_crc32c.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_crc_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_crc_cpu_detect.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_leak_check.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_stacktrace.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_strerror.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_symbolize.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_debugging_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_malloc_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_demangle_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_demangle_rust.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_decode_rust_punycode.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_utf8_for_code_point.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_str_format_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_time.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_strings.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_strings_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_string_view.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_throw_delegate.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_int128.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_base.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_raw_logging_internal.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_log_severity.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_spinlock_wait.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_civil_time.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\absl_time_zone.lib;-ignore:4221;F:\1\vcpkg\installed\x64-windows-static\debug\lib\libssl.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\libcrypto.lib;crypt32.lib;ws2_32.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\zlibd.lib;F:\1\vcpkg\installed\x64-windows-static\debug\lib\zstd.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>F:/1/hyperlog/build/decode/Debug/decoder.lib</ImportLibrary>
+      <ProgramDataBaseFile>F:/1/hyperlog/build/decode/Debug/decoder.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "F:/1/vcpkg/installed/x64-windows-static/include" /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRYPTOPP_INCLUDE_PREFIX=cryptopp;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRYPTOPP_INCLUDE_PREFIX=cryptopp;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;F:\1\vcpkg\installed\x64-windows-static\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;F:\1\vcpkg\installed\x64-windows-static\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file F:/1/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary F:/1/hyperlog/build/decode/Release/decoder.exe -installedDir F:/1/vcpkg/installed/x64-windows-static/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\logger\Release\logger.lib;F:\1\vcpkg\installed\x64-windows-static\lib\cryptopp.lib;kernel32.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotoc.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotobuf.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libupb.lib;F:\1\vcpkg\installed\x64-windows-static\lib\utf8_range.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotobuf-lite.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_check_op.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_die_if_null.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_marshalling.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_reflection.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_config.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_program_name.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_private_handle_accessor.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_commandlineflag.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_commandlineflag_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_initialize.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_raw_hash_set.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_hashtablez_sampler.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_distributions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_seed_sequences.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_entropy_pool.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_hwaes.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_hwaes_impl.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_slow.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_platform.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_seed_material.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_seed_gen_exception.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_statusor.lib;F:\1\vcpkg\installed\x64-windows-static\lib\utf8_validity.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_conditions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_message.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_examine_stack.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_format.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_nullguard.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_structured_proto.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_log_sink_set.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_globals.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_globals.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_sink.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_entry.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_proto.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_vlog_config_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_fnmatch.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_status.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cord.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_info.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cord_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_hash.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_city.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_functions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_exponential_biased.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_handle.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_synchronization.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_graphcycles_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_kernel_timeout_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_tracing_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_cord_state.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc32c.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_cpu_detect.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_leak_check.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_stacktrace.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strerror.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_symbolize.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_debugging_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_malloc_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_demangle_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_demangle_rust.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_decode_rust_punycode.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_utf8_for_code_point.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_str_format_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_time.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strings.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strings_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_string_view.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_throw_delegate.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_int128.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_base.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_raw_logging_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_severity.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_spinlock_wait.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_civil_time.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_time_zone.lib;-ignore:4221;F:\1\vcpkg\installed\x64-windows-static\lib\libssl.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libcrypto.lib;crypt32.lib;ws2_32.lib;F:\1\vcpkg\installed\x64-windows-static\lib\zlib.lib;F:\1\vcpkg\installed\x64-windows-static\lib\zstd.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>F:/1/hyperlog/build/decode/Release/decoder.lib</ImportLibrary>
+      <ProgramDataBaseFile>F:/1/hyperlog/build/decode/Release/decoder.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "F:/1/vcpkg/installed/x64-windows-static/include" /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRYPTOPP_INCLUDE_PREFIX=cryptopp;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRYPTOPP_INCLUDE_PREFIX=cryptopp;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;F:\1\vcpkg\installed\x64-windows-static\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;F:\1\vcpkg\installed\x64-windows-static\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file F:/1/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary F:/1/hyperlog/build/decode/MinSizeRel/decoder.exe -installedDir F:/1/vcpkg/installed/x64-windows-static/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\logger\MinSizeRel\logger.lib;F:\1\vcpkg\installed\x64-windows-static\lib\cryptopp.lib;kernel32.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotoc.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotobuf.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libupb.lib;F:\1\vcpkg\installed\x64-windows-static\lib\utf8_range.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotobuf-lite.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_check_op.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_die_if_null.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_marshalling.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_reflection.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_config.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_program_name.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_private_handle_accessor.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_commandlineflag.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_commandlineflag_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_initialize.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_raw_hash_set.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_hashtablez_sampler.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_distributions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_seed_sequences.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_entropy_pool.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_hwaes.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_hwaes_impl.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_slow.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_platform.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_seed_material.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_seed_gen_exception.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_statusor.lib;F:\1\vcpkg\installed\x64-windows-static\lib\utf8_validity.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_conditions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_message.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_examine_stack.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_format.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_nullguard.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_structured_proto.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_log_sink_set.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_globals.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_globals.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_sink.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_entry.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_proto.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_vlog_config_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_fnmatch.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_status.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cord.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_info.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cord_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_hash.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_city.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_functions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_exponential_biased.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_handle.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_synchronization.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_graphcycles_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_kernel_timeout_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_tracing_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_cord_state.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc32c.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_cpu_detect.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_leak_check.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_stacktrace.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strerror.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_symbolize.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_debugging_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_malloc_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_demangle_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_demangle_rust.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_decode_rust_punycode.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_utf8_for_code_point.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_str_format_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_time.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strings.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strings_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_string_view.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_throw_delegate.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_int128.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_base.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_raw_logging_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_severity.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_spinlock_wait.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_civil_time.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_time_zone.lib;-ignore:4221;F:\1\vcpkg\installed\x64-windows-static\lib\libssl.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libcrypto.lib;crypt32.lib;ws2_32.lib;F:\1\vcpkg\installed\x64-windows-static\lib\zlib.lib;F:\1\vcpkg\installed\x64-windows-static\lib\zstd.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>F:/1/hyperlog/build/decode/MinSizeRel/decoder.lib</ImportLibrary>
+      <ProgramDataBaseFile>F:/1/hyperlog/build/decode/MinSizeRel/decoder.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "F:/1/vcpkg/installed/x64-windows-static/include" /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRYPTOPP_INCLUDE_PREFIX=cryptopp;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRYPTOPP_INCLUDE_PREFIX=cryptopp;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;F:\1\vcpkg\installed\x64-windows-static\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\1\hyperlog\logger;F:\1\hyperlog\build\logger;F:\1\hyperlog\logger\compress;F:\1\hyperlog\logger\formatter;F:\1\hyperlog\logger\context;F:\1\hyperlog\logger\utils;F:\1\hyperlog\logger\crypt;F:\1\hyperlog\logger\mmap;F:\1\hyperlog\logger\sinks;F:\1\hyperlog\logger\..\third_party\fmt\include;F:\1\vcpkg\installed\x64-windows-static\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file F:/1/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary F:/1/hyperlog/build/decode/RelWithDebInfo/decoder.exe -installedDir F:/1/vcpkg/installed/x64-windows-static/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>..\logger\RelWithDebInfo\logger.lib;F:\1\vcpkg\installed\x64-windows-static\lib\cryptopp.lib;kernel32.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotoc.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotobuf.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libupb.lib;F:\1\vcpkg\installed\x64-windows-static\lib\utf8_range.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libprotobuf-lite.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_check_op.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_die_if_null.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_marshalling.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_reflection.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_config.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_program_name.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_private_handle_accessor.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_commandlineflag.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_flags_commandlineflag_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_initialize.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_raw_hash_set.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_hashtablez_sampler.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_distributions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_seed_sequences.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_entropy_pool.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_hwaes.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_hwaes_impl.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_randen_slow.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_platform.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_internal_seed_material.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_random_seed_gen_exception.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_statusor.lib;F:\1\vcpkg\installed\x64-windows-static\lib\utf8_validity.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_conditions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_message.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_examine_stack.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_format.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_nullguard.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_structured_proto.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_log_sink_set.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_globals.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_globals.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_sink.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_entry.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_proto.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_vlog_config_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_internal_fnmatch.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_status.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cord.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_info.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cord_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_hash.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_city.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_functions.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_exponential_biased.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_cordz_handle.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_synchronization.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_graphcycles_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_kernel_timeout_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_tracing_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_cord_state.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc32c.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_crc_cpu_detect.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_leak_check.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_stacktrace.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strerror.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_symbolize.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_debugging_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_malloc_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_demangle_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_demangle_rust.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_decode_rust_punycode.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_utf8_for_code_point.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_str_format_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_time.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strings.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_strings_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_string_view.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_throw_delegate.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_int128.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_base.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_raw_logging_internal.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_log_severity.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_spinlock_wait.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_civil_time.lib;F:\1\vcpkg\installed\x64-windows-static\lib\absl_time_zone.lib;-ignore:4221;F:\1\vcpkg\installed\x64-windows-static\lib\libssl.lib;F:\1\vcpkg\installed\x64-windows-static\lib\libcrypto.lib;crypt32.lib;ws2_32.lib;F:\1\vcpkg\installed\x64-windows-static\lib\zlib.lib;F:\1\vcpkg\installed\x64-windows-static\lib\zstd.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>F:/1/hyperlog/build/decode/RelWithDebInfo/decoder.lib</ImportLibrary>
+      <ProgramDataBaseFile>F:/1/hyperlog/build/decode/RelWithDebInfo/decoder.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\1\hyperlog\decode\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule F:/1/hyperlog/decode/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/decode/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\1\hyperlog\build\decode\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule F:/1/hyperlog/decode/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/decode/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\1\hyperlog\build\decode\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule F:/1/hyperlog/decode/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/decode/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\1\hyperlog\build\decode\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule F:/1/hyperlog/decode/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog -BF:/1/hyperlog/build --check-stamp-file F:/1/hyperlog/build/decode/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\1\hyperlog\build\decode\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="F:\1\hyperlog\decode\decode.cc" />
+    <ClCompile Include="F:\1\hyperlog\decode\decode_formatter.cc" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="F:\1\hyperlog\build\ZERO_CHECK.vcxproj">
+      <Project>{B1153C71-A472-3CF0-8C76-C988864446EB}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="F:\1\hyperlog\build\logger\logger.vcxproj">
+      <Project>{BA1537CA-4319-35FE-AADB-CD2775D2F065}</Project>
+      <Name>logger</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,15 @@
+# CMake generation dependency list for this directory.
+F:/1/hyperlog/third_party/googletest/googletest/CMakeLists.txt
+F:/1/hyperlog/third_party/googletest/googletest/cmake/Config.cmake.in
+F:/1/hyperlog/third_party/googletest/googletest/cmake/gtest.pc.in
+F:/1/hyperlog/third_party/googletest/googletest/cmake/gtest_main.pc.in
+F:/1/hyperlog/third_party/googletest/googletest/cmake/internal_utils.cmake
+F:/CMake/share/cmake-3.31/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in
+F:/CMake/share/cmake-3.31/Modules/CMakePackageConfigHelpers.cmake
+F:/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake
+F:/CMake/share/cmake-3.31/Modules/CheckIncludeFile.cmake
+F:/CMake/share/cmake-3.31/Modules/CheckLibraryExists.cmake
+F:/CMake/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake
+F:/CMake/share/cmake-3.31/Modules/FindPackageMessage.cmake
+F:/CMake/share/cmake-3.31/Modules/FindThreads.cmake
+F:/CMake/share/cmake-3.31/Modules/WriteBasicConfigVersionFile.cmake

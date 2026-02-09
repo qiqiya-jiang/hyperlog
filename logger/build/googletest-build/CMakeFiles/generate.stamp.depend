@@ -1,0 +1,4 @@
+# CMake generation dependency list for this directory.
+F:/1/hyperlog/third_party/googletest/CMakeLists.txt
+F:/CMake/share/cmake-3.31/Modules/CMakeDependentOption.cmake
+F:/CMake/share/cmake-3.31/Modules/GNUInstallDirs.cmake

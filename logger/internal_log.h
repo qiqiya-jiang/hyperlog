@@ -2,8 +2,8 @@
 
 #ifdef ENABLE_LOG
 
-#include "third_party/fmt/include/fmt/chrono.h"
-#include "third_party/fmt/include/fmt/core.h"
+#include "fmt/chrono.h"
+#include "fmt/core.h"
 
 #define LOG_INFO(...) \
     fmt::print("[INFO] [{}:{}] {} {}\n", __FILE__, __FILE__, std::chrono::now(), fmt::format(__VA__ARGS__))

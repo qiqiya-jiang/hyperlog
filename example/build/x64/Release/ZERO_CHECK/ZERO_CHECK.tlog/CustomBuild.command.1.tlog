@@ -1,0 +1,10 @@
+^F:\1\HYPERLOG\EXAMPLE\BUILD\CMAKEFILES\B6A8F12B703B5ACD8077534325259177\GENERATE.STAMP.RULE
+setlocal
+F:\CMake\bin\cmake.exe -SF:/1/hyperlog/example -BF:/1/hyperlog/example/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file F:/1/hyperlog/example/build/logger_example.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

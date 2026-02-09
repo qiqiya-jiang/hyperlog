@@ -7,7 +7,7 @@ namespace logger {
     class LogFactory {
         public:
             LogFactory(const LogFactory&) = delete;
-            LogFactory& opreator=(const LogFactory&) = delete;
+            LogFactory& operator=(const LogFactory&) = delete;
 
             static LogFactory& Instance();
 

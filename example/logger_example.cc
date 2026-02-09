@@ -2,9 +2,9 @@
 
 #include <chrono>
 
-#include "logger/log_handle.h"
-#include "logger/sinks/console_sink.h"
-#include "logger/sinks/effective_sink.h"
+#include "log_handle.h"
+#include "sinks/console_sink.h"
+#include "sinks/effective_sink.h"
 
 std::string GenerateRandomString(int length) {
     std::string str;
@@ -17,13 +17,13 @@ std::string GenerateRandomString(int length) {
 
 int main() {
     std::cout << "Logger Example Start!" << std::endl;
-    std::shared_ptr<logger::LogSink> sink = std::make_shared<logger::ConsoleSine>();
+    std::shared_ptr<logger::LogSink> sink = std::make_shared<logger::ConsoleSink>();
     logger::EffectiveSink::Conf conf;
-    conf.dir = "D:/logger";
+    conf.dir = "F:/1/logger_example";
     conf.prefix = "loggerdemo";
     conf.pub_key = "04827405069030E26A211C973C8710E6FBE79B5CAA364AC111FB171311902277537F8852EADD17EB339EB7CD0BA2490A58CDED2C702DFC1E"
                    "FC7EDB544B869F039C";
-
+    // private key FAA5BBE9017C96BF641D19D0144661885E831B5DDF52539EF1AB4790C05E665E
     {
         std::shared_ptr<logger::LogSink> effective_sink = std::make_shared<logger::EffectiveSink>(conf);
         logger::LogHandle handle({effective_sink});

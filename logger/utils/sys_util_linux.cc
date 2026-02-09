@@ -18,4 +18,4 @@ namespace logger {
     void LocalTime(std::tm* tm, std::time_t* now) {
         localtime_r(now, tm);
     }
-}
+} // namespace logger

@@ -17,7 +17,7 @@ namespace logger {
             std::string hex_key;
             CryptoPP::HexEncoder encoder;
             encoder.Attach(new CryptoPP::StringSink(hex_key));
-            encoder.Put(reinterpret_cast<const byte*>(binary_key.data()), binary_key.size())
+            encoder.Put(reinterpret_cast<const byte*>(binary_key.data()), binary_key.size());
             encoder.MessageEnd();
             return hex_key;
         }

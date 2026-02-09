@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="F:\1\hyperlog\build\CMakeFiles\53fe867c21ced8d446ceeb250fb95108\effective_msg.pb.cc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\1\hyperlog\build\CMakeFiles\4139e476b98de364ce952e390d0cbe65\generate_proto.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\1\hyperlog\logger\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="F:\1\hyperlog\build\logger\CMakeFiles\generate_proto" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A3D48B99-B033-3E55-974B-A6757C9F30AC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
